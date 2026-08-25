@@ -1,7 +1,7 @@
 Welcome to the filezilla-tek-dok wiki!
 
-# Sikker nedlasting
+## Sikker nedlasting
 
-# #Installasjon 
+## Installasjon 
 
-# Bruk (tilkobling og filoverføring.)
+## Bruk (tilkobling og filoverføring.)
