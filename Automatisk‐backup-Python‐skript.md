@@ -10,5 +10,5 @@ Følgende funksjoner er inkludert i nåværende versjon:
 ### **Instillasjon og Oppstart_**
 Følg disse trinne for å sette opp prosjekter
 
-1 Klonkilde koden fra GItHub
+1. Klonkilde koden fra GItHub
 
