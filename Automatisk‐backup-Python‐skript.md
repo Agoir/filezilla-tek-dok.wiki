@@ -2,4 +2,4 @@
 
 ### **_Funksjoner og Krav_**
 
-* Automatisk  komprimering via [Visit GitHub!](www.github.com)
+* Automatisk  komprimering via [Visit HOI4 Wiki!](https://hoi4.paradoxwikis.com/Hearts_of_Iron_4_Wiki)
