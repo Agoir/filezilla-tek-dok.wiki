@@ -16,6 +16,7 @@ Følg disse trinne for å sette opp prosjekter
 
 ### **Eksempel på Kjørring_**
 Bruk følgende kommando i terminalen for å starte backup manuelt. 
+
 python backup.py --source /data --target /backup
 
 
