@@ -3,7 +3,7 @@
 ### **_Funksjoner og Krav_**
 Følgende funksjoner er inkludert i nåværende versjon:
 
-* Automatisk  komprimering via [Visit HOI4 Wiki!](https://hoi4.paradoxwikis.com/Hearts_of_Iron_4_Wiki)
+* Automatisk  komprimering via [Visit The New Order unofficial Wiki!](https://the-new-order-last-days-of-europe.fandom.com/wiki/The_New_Order:_Last_Days_of_Europe_Wiki)
 * Loggføring av alle handlinger til en tekstfil
 * Varsle via mail derfor en feil oppstår
 
