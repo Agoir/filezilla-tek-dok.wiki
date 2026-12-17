@@ -55,4 +55,4 @@ Gjennomfør regelmessig sikkerhetskontroller.
 
 _NDLA informasjonsteknologi_
 
-[NDLA Informasjonsteknologi og medieproduksjon](https://ndla.no/e/engelsk-yf/informasjonsteknologi-og-medieproduksjon/01852a64e2)
+[IT-sikkerhet Teknologiforståelse](https://ndla.no/en/f/teknologiforstaelse-im-ikm-vg1/087c23101fc5)](https://ndla.no/en/r/teknologiforstaelse-im-ikm-vg1/it-sikkerhet/314670eaec)
