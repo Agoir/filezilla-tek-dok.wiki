@@ -55,4 +55,4 @@ Gjennomfør regelmessig sikkerhetskontroller.
 
 _NDLA informasjonsteknologi_
 
-[IT-sikkerhet Teknologiforståelse](https://ndla.no/en/f/teknologiforstaelse-im-ikm-vg1/087c23101fc5)](https://ndla.no/en/r/teknologiforstaelse-im-ikm-vg1/it-sikkerhet/314670eaec)
+[IT-sikkerhet Teknologiforståelse](https://ndla.no/en/r/teknologiforstaelse-im-ikm-vg1/it-sikkerhet/314670eaec)
